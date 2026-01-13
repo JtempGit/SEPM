@@ -1,0 +1,35 @@
+# Core
+numpy
+pandas
+scipy
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Machine Learning
+scikit-learn
+xgboost
+lightgbm
+catboost
+
+# Deep Learning
+tensorflow
+keras
+torch
+torchvision
+
+# NLP
+nltk
+spacy
+transformers
+
+# Utilities
+joblib
+tqdm
+
+# Jupyter + VS Code
+jupyter
+ipykernel
+notebook
